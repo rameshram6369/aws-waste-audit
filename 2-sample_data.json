@@ -1,0 +1,16 @@
+{
+  "ec2": [
+    {"id": "i-0a1b2c3d4e5f60001", "name": "web-prod-1", "state": "running", "type": "t3.small", "cpu_avg_7d": 31.5, "tags": {"Owner": "ramesh", "Env": "prod"}},
+    {"id": "i-0a1b2c3d4e5f60002", "name": "old-test-box", "state": "stopped", "type": "t3.medium", "cpu_avg_7d": 0.0, "tags": {}},
+    {"id": "i-0a1b2c3d4e5f60003", "name": "build-agent", "state": "running", "type": "t3.large", "cpu_avg_7d": 1.8, "tags": {"Owner": "ramesh"}}
+  ],
+  "ebs": [
+    {"id": "vol-0aa11bb22cc33dd01", "size_gb": 50, "attached_to": "i-0a1b2c3d4e5f60001"},
+    {"id": "vol-0aa11bb22cc33dd02", "size_gb": 100, "attached_to": null},
+    {"id": "vol-0aa11bb22cc33dd03", "size_gb": 20, "attached_to": null}
+  ],
+  "eip": [
+    {"ip": "203.0.113.10", "associated_with": "i-0a1b2c3d4e5f60001"},
+    {"ip": "203.0.113.11", "associated_with": null}
+  ]
+}

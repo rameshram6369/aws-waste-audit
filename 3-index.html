@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AWS Waste Audit</title>
+<style>
+body{font-family:system-ui,sans-serif;margin:0;background:#f6f5f1;color:#111}
+main{max-width:960px;margin:0 auto;padding:40px 20px}
+h1{font-size:2rem;margin:0 0 4px} .sub{color:#555;margin:0 0 28px}
+.cards{display:flex;gap:16px;margin-bottom:28px;flex-wrap:wrap}
+.card{background:#fff;border:1px solid #ddd;padding:16px 20px;min-width:160px}
+.card b{display:block;font-size:1.8rem}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid #ddd}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid #eee;vertical-align:top;font-size:.92rem}
+th{background:#111;color:#fff} tr.high td:first-child{color:#b00020;font-weight:700}
+tr.medium td:first-child{color:#a65b00;font-weight:700} tr.low td:first-child{color:#555}
+footer{margin-top:24px;color:#666;font-size:.85rem}
+</style></head><body><main>
+<h1>AWS Waste Audit</h1>
+<p class="sub">Source: sample_data.json (demo) &middot; generated 2026-12-03 03:17 UTC</p>
+<div class="cards"><div class="card"><b>6</b>findings</div>
+<div class="card"><b>$13.20</b>avoidable per month</div></div>
+<table><tr><th>Severity</th><th>Type</th><th>Resource</th><th>What to do</th><th>~Cost/mo</th></tr><tr class='high'><td>high</td><td>EBS</td><td><code>vol-0aa11bb22cc33dd02</code></td><td>Unattached 100 GB volume. Snapshot it, then delete.</td><td>$8.00</td></tr><tr class='high'><td>high</td><td>EBS</td><td><code>vol-0aa11bb22cc33dd03</code></td><td>Unattached 20 GB volume. Snapshot it, then delete.</td><td>$1.60</td></tr><tr class='high'><td>high</td><td>EIP</td><td><code>203.0.113.11</code></td><td>Elastic IP not attached to anything. Release it.</td><td>$3.60</td></tr><tr class='medium'><td>medium</td><td>EC2</td><td><code>i-0a1b2c3d4e5f60002</code></td><td>Stopped instance. Its disks still cost money. Snapshot and terminate if unused.</td><td>-</td></tr><tr class='medium'><td>medium</td><td>EC2</td><td><code>i-0a1b2c3d4e5f60003</code></td><td>Running but idle: 1.8% average CPU over 7 days. Consider a smaller type or stopping it.</td><td>-</td></tr><tr class='low'><td>low</td><td>EC2</td><td><code>i-0a1b2c3d4e5f60002</code></td><td>No Owner tag. Nobody is accountable for this instance.</td><td>-</td></tr></table>
+<footer>Learning project. Demo data is made up. Cost numbers are rough estimates.</footer>
+</main></body></html>
